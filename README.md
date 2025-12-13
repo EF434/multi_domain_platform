@@ -1,2 +1,5 @@
-# multi_domain_platform
-CST1510 - Week 12 - Multi Domain Platform (Object Oriented Programming)
+# CW2_CST1510_M01041173
+
+Student Name: Emaan Fatima
+Student ID: M01041173
+Course: CST1510 -CW2 - Multi-Domain Intelligence Platform

@@ -1,0 +1,11 @@
+pandas
+bcrypt
+sqlite3
+pathlib
+openai>=1.30.0
+streamlit
+numpy
+pytest
+sqlalchemy
+fastapi
+uvicorn
